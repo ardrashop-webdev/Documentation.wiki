@@ -1,3 +1,5 @@
+## Creating an issue
+
 1. Go to the project's production repository, i.e. [ardrashop-webdev/www.ardrashop.com](https://github.com/ardrashop-webdev/www.ardrashop.com).
 
 2. Click on "Issue" tab, as shown in the image below.
@@ -31,3 +33,11 @@
    ![image](https://user-images.githubusercontent.com/121326291/214802735-f8bd19a4-08eb-451c-94ba-f4a9f594ef29.png)
 
 10. Now click the "Submit new issue" button at the bottom of the page.
+
+## Assigning an issue to yourself
+
+1. Got to the organization [project page](https://github.com/orgs/ardrashop-webdev/projects/2)
+
+2. Click on the issue you want to start working on.
+
+3. On the right side of the screen, click on the "assign yourself"
