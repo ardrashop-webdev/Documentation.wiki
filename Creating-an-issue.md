@@ -1,4 +1,3 @@
-## Creating an Issue
 1. Go to the project's production repository, i.e. [ardrashop-webdev/www.ardrashop.com](https://github.com/ardrashop-webdev/www.ardrashop.com).
 
 2. Click on "Issue" tab, as shown in the image below.
