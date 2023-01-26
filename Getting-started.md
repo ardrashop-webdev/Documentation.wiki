@@ -40,5 +40,5 @@ npm run export
 
 Finally, we need to deploy the website. To perform the deployment we need to commit the changes to the master branch. The deployment is done automatically by github actions.
 
-Open <Your Name>.dev.ardrashop.com with your browser to see the live result.
+Open \<Your Name>.dev.ardrashop.com with your browser to see the live result.
 
