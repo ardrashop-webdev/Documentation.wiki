@@ -14,6 +14,14 @@ To start the development server for the application:
 npm run dev
 ```
 
+# Installing a dependency
+
+To install a dependency:
+
+```bash
+npm install <library_name>
+```
+
 # Deployment
 
 The website is deployed using [Firebase](https://firebase.google.com/). To deploy the website, run the following command:
