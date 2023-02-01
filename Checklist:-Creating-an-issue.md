@@ -1,4 +1,4 @@
-Creating an issue
+## Creating an issue
 
 1. Go to the project's production repository, i.e. [ardrashop-webdev/www.ardrashop.com](https://github.com/ardrashop-webdev/www.ardrashop.com).
 
