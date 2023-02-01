@@ -18,4 +18,10 @@
 
    ![image](https://user-images.githubusercontent.com/121326291/216070397-5d042fca-fad8-4a88-a7c2-6f25029c26ad.png)
 
-7. Now click the "Create branch" button and start working on the issue.
+7. Now click the "Create branch" button.
+
+8. Now in the "Projects" section, above the "Development section", click on the project name and select "In progress".
+
+   ![image](https://user-images.githubusercontent.com/121326291/216072649-08225b12-5b70-4521-86ca-b0ee52061756.png)
+
+9. Now start working on the issue.
